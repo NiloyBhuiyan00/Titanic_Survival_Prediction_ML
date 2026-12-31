@@ -39,6 +39,7 @@ The following 8 classification algorithms were implemented:
 | XGBoost | 79.35% |
 
 ## Best Model
+
 **Gradient Boosting Classifier**
 
 - Accuracy: 83.23%
@@ -77,12 +78,17 @@ The trained model was saved using Python Pickle for future predictions.
 Titanic_Survival_Prediction_ML/
 │
 ├── data/
+│   └── titanic.csv
+│
 ├── notebooks/
-│   └── Titanic_Survival_Prediction.ipynb
+│   └── titanic_survival_prediction.ipynb
+│
 ├── models/
 │   └── model_gradient_boosting_titanic.pkl
+│
 ├── requirements.txt
-└── README.md
+├── README.md
+└── .gitignore
 ```
 
 ## How to Run
